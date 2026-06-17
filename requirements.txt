@@ -1,0 +1,9 @@
+streamlit
+pandas
+yfinance
+feedparser
+plotly
+finnhub-python
+python-dotenv
+websocket-client
+streamlit-autorefresh
